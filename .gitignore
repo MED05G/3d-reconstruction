@@ -1,0 +1,11 @@
+# run outputs
+out_*/
+calib_vis/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# macOS
+.DS_Store
